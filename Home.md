@@ -1,0 +1,5 @@
+Welcome to the audio-auditions wiki!
+
+The goal of this project is to create a DAPP (Decentralised Application) for audio auditions from a script of a play.  A director would be able to choose a script and open it for auditions.  Users will be able to audition by recording their parts using the script to record.  These parts could then be sent to the director who could then evaluate and consider and then create a production script that will link all character parts with users audition parts making a full production of all speaking parts.  This would be available to all users who would be able to listen and help learn their parts.
+
+Making this decentralised by using 3Box as the user identity and settings manager and making use of ipfs as the data store for audio recordings.  Using ipfs for file storage will require a pinning node to keep audio files available to all users may require the director to provide that service.  Not sure if using infura or the 3Box pinning nodes will be an option.
